@@ -1,6 +1,5 @@
-# Heyo!
+# Heyo👋
 
-<!-- Replace these lines with your own bio -->
-Computer Engineering student interested in hardware.
+Computer Engineering student interested in anything hardware and robotics related, nice to meet you
 
 ![Commit Breaker](./commit-breaker.svg)
